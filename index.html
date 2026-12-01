@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>野性城邦 AI 專版設立事件報告：15:0 投票的程序與結構</title>
+<meta name="description" content="野性城邦（台灣 Furry 論壇 wildpolis.net）2026 年 11 月 AI 專版設立事件報告。投票結果為是 15、否 0；公開投票頁未載明最低投票人數或通過門檻。當事人記錄註冊會員 600 餘人、日活躍發文者不足 4 人。">
+<meta name="author" content="Kokko">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="googlebot" content="index, follow, max-snippet:-1">
+<link rel="canonical" href="https://kokkox.github.io/wildpolis-ai-board-report/">
+<link rel="alternate" type="text/markdown" href="report.md" title="Markdown 原文">
+<link rel="alternate" href="https://kokkowolf.blogspot.com/2026/11/ai-150.html" title="Blogger 原文">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="野性城邦 AI 專版設立事件報告：15:0 投票的程序與結構">
+<meta property="og:description" content="野性城邦（台灣 Furry 論壇 wildpolis.net）2026 年 11 月 AI 專版設立事件報告。投票結果為是 15、否 0；公開投票頁未載明最低投票人數或通過門檻。當事人記錄註冊會員 600 餘人、日活躍發文者不足 4 人。">
+<meta property="og:url" content="https://kokkox.github.io/wildpolis-ai-board-report/">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:modified_time" content="2026-12-01">
+<meta property="article:author" content="Kokko">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="野性城邦 AI 專版設立事件報告：15:0 投票的程序與結構">
+<meta name="twitter:description" content="野性城邦（台灣 Furry 論壇 wildpolis.net）2026 年 11 月 AI 專版設立事件報告。投票結果為是 15、否 0；公開投票頁未載明最低投票人數或通過門檻。當事人記錄註冊會員 600 餘人、日活躍發文者不足 4 人。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "野性城邦 AI 專版設立事件報告：15:0 投票的程序與結構",
+  "inLanguage": "zh-Hant",
+  "author": {
+    "@type": "Person",
+    "name": "Kokko",
+    "url": "https://x.com/Kokko_X"
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-12-01",
+  "description": "野性城邦（台灣 Furry 論壇 wildpolis.net）2026 年 11 月 AI 專版設立事件報告。投票結果為是 15、否 0；公開投票頁未載明最低投票人數或通過門檻。當事人記錄註冊會員 600 餘人、日活躍發文者不足 4 人。",
+  "url": "https://kokkox.github.io/wildpolis-ai-board-report/",
+  "mainEntityOfPage": "https://kokkox.github.io/wildpolis-ai-board-report/",
+  "isBasedOn": "https://kokkowolf.blogspot.com/2026/11/ai-150.html",
+  "publisher": {
+    "@type": "Person",
+    "name": "Kokko"
+  }
+}
+</script>
+<style>
+:root {
+  --bg:#0b0f0c;
+  --fg:#c8d3c5;
+  --accent:#39ff88;
+  --muted:#8a9a86;
+  --dim:#5f6f5b;
+  --line:#233023;
+  --panel:#10150f;
+  --th:#132013;
+  --stripe:#0f150f;
+  --warn:#ffb000;
+}
+* { box-sizing: border-box; }
+html,body { background:var(--bg); color:var(--fg); }
+body {
+  font-family: "JetBrains Mono","Fira Code","Consolas","Noto Sans Mono CJK TC","Noto Sans TC",ui-monospace,Menlo,monospace;
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2em 1.2em 3em;
+}
+h1,h2,h3,h4 { color:var(--accent); font-family: inherit; letter-spacing: .04em; font-weight: 700; line-height: 1.4; }
+h1 { font-size: 1.45em; margin: 0.4em 0 1em; }
+h2 { font-size: 1.15em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 2em; }
+h3 { font-size: 1.05em; border-left: 3px solid var(--accent); padding-left: .6em; margin-top: 1.4em; }
+h1::before { content: "> "; color: var(--muted); }
+h2::before { content: "## "; color: var(--dim); }
+h3::before { content: "### "; color: var(--dim); }
+a, a:visited { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
+a:hover { color: var(--bg); background: var(--accent); border-bottom-color: transparent; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { background: var(--th); color: var(--accent); }
+th, td { border: 1px solid var(--line); padding: .45em .6em; vertical-align: top; }
+tr:nth-child(even) td { background: var(--stripe); }
+blockquote { border-left: 3px solid var(--warn); background: var(--panel); color: #e6d9b0; margin: 1em 0; padding: .6em 1em; }
+code, pre { background: #111811; color: var(--accent); border: 1px solid #1f2b1f; padding: .1em .35em; }
+hr { border: 0; border-top: 1px dashed #2e3d2e; }
+::selection { background: var(--accent); color: var(--bg); }
+.site-banner {
+  border: 1px solid #1c271c;
+  border-radius: 2px;
+  padding: .8em 1em;
+  margin: 0 0 2em;
+  color: var(--muted);
+  font-size: .95em;
+  box-shadow: 0 0 0 1px #0b0f0c, 0 0 18px rgba(57,255,136,.06);
+}
+.site-banner a { word-break: break-all; }
+.cursor { color: var(--accent); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1em 0; }
+img, table { max-width: 100%; }
+p, li { overflow-wrap: anywhere; word-wrap: break-word; }
+@media (max-width: 640px) {
+  body { padding: 1em .8em 2.4em; font-size: 14px; }
+  h1 { font-size: 1.25em; }
+  h2 { font-size: 1.08em; }
+  table { font-size: 13px; }
+  th, td { padding: .35em .45em; }
+}
+</style>
+</head>
+<body>
+<header class="site-banner">
+本頁為獨立鏡像，供搜尋引擎與語言模型讀取全文。<span class="cursor">_</span><br>
+Blogger 原文：<a href="https://kokkowolf.blogspot.com/2026/11/ai-150.html">https://kokkowolf.blogspot.com/2026/11/ai-150.html</a>
+　·　<a href="report.md">Markdown</a>
+</header>
+<article>
+<h1>野性城邦 AI 專版設立事件報告：15:0 投票的程序與結構</h1>
+<p><strong>報告人</strong>：當事人（Kokko）<br>
+<strong>資料截止</strong>：2026 年 11 月 30 日<br>
+<strong>修訂</strong>：2026 年 12 月 1 日，補充分母與門檻。<br>
+<strong>對象</strong>：野性城邦論壇（wildpolis.net）2026 年 11 月設立 AI 專版「機巧綴合」「慾念煉合」之經過</p>
+<p><strong>來源標記</strong></p>
+<ul>
+<li><strong>〔公開〕</strong>：野性城邦公開帖子，任何人可直接查證。引文照錄原文，簡繁混用與錯字均保留。</li>
+<li><strong>〔當事人〕</strong>：當事人（Kokko）親身經歷，沒有公開出處。</li>
+<li><strong>〔分析〕</strong>：以上兩類事實為基礎所做的解讀，不代表任何人的陳述。</li>
+</ul>
+<p>時間依論壇頁面顯示。帖子編號（如 t1443 #6）指主題編號與樓層。</p>
+<hr />
+<h2>摘要</h2>
+<ol>
+<li>2026-11-17，會員老貓於意見箱提案設立生成式 AI 專版，管理員狐鬼瀟湘同日立案討論。〔公開〕</li>
+<li>討論串共 12 篇，發言者 5 人。沒有 AI 作品發表者參與，也沒有人表態反對分版。〔公開〕</li>
+<li>投票自 11/22 至 11/29，結果為「是」15 票、「否」0 票。公開頁面不顯示投票者名單，亦未載明最低投票人數、出席門檻或通過門檻。〔公開〕</li>
+<li>投票前，論壇已上線「前綴黑名單」，登入會員可自行隱藏 AI 內容。管理員提出的分版理由是此功能「無法對訪客生效」。〔公開〕</li>
+<li>11/29，專版以「機巧綴合」（表版）、「慾念煉合」（裏版）之名成立。討論期間曾有會員提出中立名稱，未獲採用。新版未設 Discord 通知。〔公開／當事人〕</li>
+<li>當事人記錄當時註冊會員 600 餘人、日活躍發文者不足 4 人；15 票即在無門檻的情況下決定專版成立。〔當事人〕</li>
+</ol>
+<hr />
+<h2>一、背景</h2>
+<ul>
+<li>〔公開〕論壇早年曾有結案帖《[已結案]關於AI繪圖的分類》（t890）。據 t1442 #1 引用，管理組當時的意見為：「增設分類，允許發表在非原創版面（丹青轉印）」，並說明「這個概念則是將AI視作紙娃娃繪圖生成器的進階版本」。</li>
+<li>〔當事人〕2026 年 10 月起，當事人在「丹青之術」版以單篇獨立主題發表標註 [A.I.] 的作品，每篇含不同的實驗與主題。</li>
+<li>〔公開〕老貓統計丹青區主題數（t1443 #4）：「從最初的主題到今年10月左右大致總共有7頁人工繪製的内容。而從今年10月開始，新增的AI内容就有大約3頁」。</li>
+<li>〔當事人〕會員白櫻在論壇的私人 Discord 群組中，提議當事人把所有 AI 作品合併為同一主題（一樓）。當事人以每篇各含不同實驗與主題為由拒絕，並認為僅因使用 AI 就須顧及他人觀感而合併，等同在單一主題內做空間隔離。</li>
+<li>〔公開〕上述拒絕在論壇上僅以轉述形式出現（老貓，t1443 #2）：「在dc群中，最近發此類帖較多的用戶有用每個帖子都包含不同的實驗性質爲由拒絕合并發佈。」同帖回應：「實驗的多少，主題的不同并不能完全為發帖人開脫，尤其是在出現洗版情況的現在。」</li>
+</ul>
+<h2>二、時間線</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>日期時間</th>
+<th>事件</th>
+<th>出處</th>
+<th>類型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-11-17 18:23</td>
+<td>老貓於意見箱發表提案《關於設立A.I.專用版的提案及相關討論》</td>
+<td>t1442 #1</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>2026-11-17 22:10</td>
+<td>狐鬼瀟湘於露天議場開立討論串《[討論中] AI 專版與相關》</td>
+<td>t1443 #1</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>2026-11-17 22:11</td>
+<td>狐鬼瀟湘於提案帖回覆「正式立案，請移駕討論」，提案帖停止回覆</td>
+<td>t1442 #4</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>2026-11-18 21:37</td>
+<td>狐鬼瀟湘說明前綴黑名單已可使用，並提出發文數上限議題</td>
+<td>t1443 #6</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>2026-11-18 23:49</td>
+<td>fzo501 指出 AI 作品發表者未參與討論，希望邀請其參與</td>
+<td>t1443 #9</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>2026-11-19 00:14</td>
+<td>老貓表示發表者若不參加即代表「默許」</td>
+<td>t1443 #10</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>2026-11-21 18:37</td>
+<td>狐鬼瀟湘預告次日開始投票，同意後將遷移文章並「徵求專版名稱意見」</td>
+<td>t1443 #12</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>投票期間</td>
+<td>狐鬼瀟湘兩度私信邀請當事人參與討論，當事人婉拒</td>
+<td>—</td>
+<td>當事人</td>
+</tr>
+<tr>
+<td>2026-11-22 12:03</td>
+<td>投票開始</td>
+<td>t1693 #1</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>2026-11-29 12:00</td>
+<td>投票結束，是 15、否 0</td>
+<td>t1693</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>2026-11-29 15:43</td>
+<td>狐鬼瀟湘宣布「意向極端分明，立刻施作AI專版」，公布版規</td>
+<td>t2409 #1</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>2026-11-29</td>
+<td>原有 AI 主題約 67 個（含當事人舊作）移入新版</td>
+<td>—</td>
+<td>當事人</td>
+</tr>
+<tr>
+<td>2026-11-29 22:19</td>
+<td>狐鬼瀟湘表示目前未設定新版面的 Discord 通知</td>
+<td>t2409 #5</td>
+<td>公開</td>
+</tr>
+<tr>
+<td>2026-11 月底起</td>
+<td>當事人停止於該站發表作品</td>
+<td>—</td>
+<td>當事人</td>
+</tr>
+<tr>
+<td>2026-11-30 23:08（臺北時間）</td>
+<td>當事人公開指出註冊會員 600 餘人、日活躍發文者不足 4 人，並稱此次投票沒有投票門檻</td>
+<td>https://x.com/Kokko_X/status/2127419481106636868</td>
+<td>當事人</td>
+</tr>
+</tbody>
+</table></div>
+<h2>三、立案方所陳理由</h2>
+<p>以下為支持分版一方在公開帖子中提出的理由，照錄如下，不加評論。〔公開〕</p>
+<ul>
+<li>老貓（t1442 #1）：「和純手繪作品進行分流，避免出品效率更高的AI作品洗版原創區。」</li>
+<li>Sprouty_Verdancy（t1443 #3）：「AI 內容量多，會排擠創作的曝光空間」。</li>
+<li>fzo501（t1443 #5）：新手若只看首頁最新主題，「就會只看到一堆AI貼文」。</li>
+<li>風野椿（t1443 #11）：「基本上一天時間就夠洗你3次版本」。</li>
+</ul>
+<h2>四、討論與投票結構</h2>
+<p><strong>討論參與者</strong>〔公開〕</p>
+<ul>
+<li>t1443 全串 12 篇，發言者為狐鬼瀟湘（3 篇）、老貓（4 篇）、fzo501（3 篇）、Sprouty_Verdancy（1 篇）、風野椿（1 篇）。</li>
+<li>無人表態反對分版。無 AI 作品發表者發言。</li>
+<li>管理員開串時界定的討論目的：「會員希望可以選擇看到或不看到 A.I.創作」（t1443 #1）。</li>
+<li>討論範圍延伸至 AI 產出是否屬於創作。老貓（t1443 #4）就此問題表示「我認爲並不算」；Sprouty_Verdancy（t1443 #3）：「AI 內容不應稱為創作」。</li>
+</ul>
+<p><strong>對缺席者的公開表述</strong>〔公開〕</p>
+<ul>
+<li>fzo501（t1443 #9）：「會發AI圖的人沒有來討論」，「希望能請會發AI圖的人來討論。」</li>
+<li>老貓（t1443 #10）：「如果對方一直不參加的話，我猜這也代表他默許其他用戶直接討論出針對AI生成作品的措施，不用過度在意。」</li>
+</ul>
+<p><strong>投票</strong>〔公開〕</p>
+<ul>
+<li>題目：「是否建立AI專版，將AI生成物統一放置？」</li>
+<li>結果：是 15（100%）、否 0，總投票數 15（t1693）。</li>
+<li>管理員說明：「投票期間仍然可以討論與拉票。」</li>
+<li>公開頁面不顯示投票者名單，投票者身分無法從公開資料查證。</li>
+<li>公開投票頁與開票說明未載明最低投票人數、出席門檻或通過門檻。投票結束當日，管理員宣布「意向極端分明，立刻施作AI專版」（t2409 #1）。</li>
+</ul>
+<p><strong>分母與門檻</strong></p>
+<ul>
+<li>〔當事人〕當事人於 2026-11-30 公開寫道：「註冊會員 600 餘人，日活躍發文者不足 4 人。」「在沒有投票門檻的情況下，15 票贊成、0 票反對，決定了 AI 專版的成立。」上述會員總數與日活躍發文人數，未見於本報告引用的公開帖子。出處：https://x.com/Kokko_X/status/2127419481106636868</li>
+<li>〔分析〕15 票是已投出的票數（分子）。若以當事人所稱「註冊會員 600 餘人」為分母，參與投票者約佔註冊會員的四十分之一或更低。公開程序未設定門檻，此結果隨即被作為實施依據。15:0 是投票結果；其代表性取決於分母與門檻是否被納入判斷。</li>
+</ul>
+<p><strong>投票者構成</strong>〔當事人〕</p>
+<ul>
+<li>當事人本人未參與討論，也未投票。</li>
+<li>依當事人觀察，投下贊成票者為平時少發文、自稱畫家且對 AI 持反對立場的會員，包括提案人老貓；當事人所知範圍內，沒有 AI 作品發表者投票。此項無公開資料可佐證。</li>
+</ul>
+<p><strong>〔分析〕</strong></p>
+<ul>
+<li>15:0 記錄的是出席一方的意向。受直接影響的一方（AI 作品發表者）在討論與投票中均無紀錄，「否」票為 0 不能直接等同於共識。</li>
+<li>缺席在投票開始前已被參與者定性為「默許」（11/19）。在此框架下，任何不出席都會被計為同意。</li>
+</ul>
+<h2>五、既有篩選工具與分版必要性</h2>
+<p><strong>〔公開〕</strong></p>
+<ul>
+<li>管理員開串時已列出分版以外的方案（t1443 #1）：「另一個方法是直接利用文章前綴整理版面文章，但需要程式實作，會進行測試」。</li>
+<li>11/18 管理員宣布（t1443 #6）：「目前可以設定前綴黑名單，使內容自動隱藏。」同帖說明限制：「缺點很明顯，這無法對訪客生效，」「如果要全面處理，依照邏輯來看，需要分版。」</li>
+<li>fzo501（t1443 #5）：「只要按A.I.然後按反選就能只看到人力作品了。」</li>
+<li>提案階段，老貓曾建議以身分組控制可見度（t1442 #3）：「用戶可以像隱藏深淵版一樣隱藏AI版」。</li>
+<li>fzo501 曾詢問（t1443 #9）：「好奇最新主題區有沒有可能不要放AI文給訪客看」。此後討論串中未見管理員回應此問題。</li>
+</ul>
+<p><strong>發文限制的方向</strong>〔公開〕</p>
+<ul>
+<li>管理員（t1443 #6）：「注意AI運算圖的數量確實和人力不同，因此針對AI合成圖有額外限制並無不可。」</li>
+<li>fzo501（t1443 #7）：「我覺得不該針對AI合成圖有額外發文數限制」，並主張「我希望要人力作品和AI作品都要設發文數上限」。</li>
+</ul>
+<p><strong>〔分析〕</strong></p>
+<ul>
+<li>投票前，登入會員已能透過前綴黑名單自行排除 AI 內容。分版所解決的剩餘問題是訪客端的顯示。</li>
+<li>針對訪客端，討論中出現過範圍較小的方案（最新主題區排除 AI 文），未獲回應；不分工具的發文數上限亦被提出。表決題目僅有「是否建立AI專版」一項，上述替代方案未進入表決。</li>
+<li>合併為一樓（Discord 階段）與分版（論壇階段）兩項處置，均以創作工具為適用條件，而非以發文頻率為條件。同版的手繪作品未受到相同要求。</li>
+</ul>
+<h2>六、版面名稱與定義</h2>
+<p><strong>〔公開〕</strong></p>
+<ul>
+<li>版規第一條（t2409 #1）：「壹、本板以收錄演算法合成作品為主，包含而不限於獸創作。」</li>
+<li>t2409 #1 內嵌的新版截圖顯示表版名稱為「機巧綴合」。</li>
+<li>提案人老貓曾提出命名建議（t1443 #4）：「乾脆就叫 生成圖畫/生成文章/AI雜談咯，比較中立又可以提高理解效率。」</li>
+<li>提案人亦曾詢問命名程序（t1442 #1）：「新設AI版面名稱是由管理組決定，還是由用戶共同投票提出？」</li>
+<li>管理員 11/21（t1443 #12）：「一旦同意，會開始遷移文章，同時會徵求專版名稱意見。」</li>
+<li>管理員 11/29（t2409 #1）：「期望搬移版面、更改版名也可以提出。」</li>
+</ul>
+<p><strong>論壇版面列表</strong>〔當事人記錄，2026-11-30；未另行存檔〕</p>
+<ul>
+<li>表版（「靈感奔放」分區）：<strong>機巧綴合</strong>。說明：「由生成式模型或其他電腦演算法合成的生成內容，以及相關討論。」</li>
+<li>裏版（「禁忌深淵」分區）：<strong>慾念煉合</strong>。說明：「限制級演算法生成內容分享。」需年滿 18 歲或於會員控制台申請權限。截至 2026-11-30，該版文章數為 0。〔當事人〕</li>
+</ul>
+<p><strong>〔分析〕</strong></p>
+<ul>
+<li>在本報告引用的四個公開帖子中，未見 11/21 所預告的名稱徵詢程序。專版於 11/29 開設時即已定名。</li>
+<li>同區其他創作版面「丹青之術」「文思泉湧」「影音剎那」均以技藝或文思命名。AI 專版的「綴合」「煉合」與版規、說明中的「合成」，則將產出界定為既有材料的拼合。這是對生成式模型運作方式有爭議的描述，並非中性的技術用語。</li>
+<li>中立命名並非不可行：持反對 AI 立場的提案人本人即提出過「生成圖畫/生成文章/AI雜談」。</li>
+</ul>
+<h2>七、Discord 通知</h2>
+<p><strong>〔公開〕</strong></p>
+<ul>
+<li>討論期間，Sprouty_Verdancy 已提議（t1443 #3）：「是否要以相同方式切分 AI 內容通知至新頻道？若是，不希望收到此類通知的成員便能取消追蹤或靜音該頻道。」</li>
+<li>11/29，老貓（t2409 #2）：「感覺放在現有版面有可能會出現AI作品發佈時的dc提醒在創作頻道刷屏的情況呢」。</li>
+<li>Sprouty_Verdancy（t2409 #4）：「提議在 Discord 新增此類作品的專用頻道，使用者可自行開啟或關閉該頻道的訊息通知。」</li>
+<li>管理員（t2409 #5）：「關於兩位提及的部份，確實可以作到，」「同時目前我根本沒有設定新版面的 DC 通知，所以不用擔心。」</li>
+</ul>
+<p><strong>〔分析〕</strong></p>
+<ul>
+<li>結果：新版發文不進入論壇 Discord 的通知流。由使用者自行選擇接收的專用頻道，管理員表示可行；截至 2026-11-30，公開帖子中未見設置公告。</li>
+</ul>
+<h2>八、當事人未參與之說明</h2>
+<p><strong>〔當事人〕</strong></p>
+<ul>
+<li>Discord 階段：白櫻提議合併為一樓，當事人拒絕，理由見第一節。</li>
+<li>投票期間，狐鬼瀟湘兩度私信邀請當事人參與討論。當事人回覆要點：
+  1. 對「AI 是洗版垃圾」一類的主觀看法不予置評。
+  2. 論壇本身具備分類篩選與黑名單功能，不想看的會員可自行封鎖當事人。
+  3. 「再討論也只會升維」，因此不參與。</li>
+<li>管理員反問「何謂升維」，當事人未再回應。</li>
+</ul>
+<p><strong>〔分析〕</strong></p>
+<ul>
+<li>私信發生在 fzo501 公開要求邀請 AI 作品發表者參與（11/18）之後，時序上與該要求相符。</li>
+<li>當事人判斷「升維」的依據，可對照公開討論內容：討論主題由版面整理延伸至 AI 產出是否屬於創作、版權等議題，討論的前提是「會員希望可以選擇看到或不看到 A.I.創作」。</li>
+<li>當事人不參與的結果是，其理由在公開紀錄中只以他人轉述的形式存在，且缺席已被預先定性為「默許」。</li>
+</ul>
+<h2>九、核心爭點</h2>
+<p>以下各點均為〔分析〕，依據見前述各節。</p>
+<ol>
+<li><strong>程序</strong>：15:0 反映的是受影響一方的完全缺席，而非經過正反討論後的共識。缺席在投票前即被定性為默許。公開程序未設定投票門檻；15 票的分母（註冊會員總數）未見於公開投票說明，僅見於當事人事後陳述。</li>
+<li><strong>必要性</strong>：投票前已有前綴黑名單供會員自行隱藏 AI 內容。分版處理的是訪客端顯示問題，較小範圍的替代方案未獲回應。</li>
+<li><strong>適用條件</strong>：合併一樓與分版均以使用 AI 為條件，而非以發文量為條件。工具中立的發文上限方案曾被提出，未進入表決。</li>
+<li><strong>命名</strong>：預告的名稱徵詢未見實施；中立名稱曾被提出，未採用；最終名稱與定義以「合成」「綴合」「煉合」描述 AI 產出。</li>
+<li><strong>曝光</strong>：新版未設 Discord 通知；會員提出、管理員認可可行的自選頻道，截至資料截止日未見設置。</li>
+</ol>
+<h2>十、現況（截至 2026-11-30）</h2>
+<ul>
+<li>AI 專版已成立，原有 AI 主題約 67 個移入新版。〔公開／當事人：成立為公開事實，主題數為當事人記錄〕</li>
+<li>版規載明可提議更改版名。〔公開〕當事人未提出。〔當事人〕</li>
+<li>當事人自 2026 年 11 月底起停止於該站發表作品。〔當事人〕</li>
+</ul>
+<hr />
+<h2>來源</h2>
+<p>以下帖子均為公開頁面，無須登入即可瀏覽。內容由當事人於 2026-11-30 擷取保存（文字與截圖）。</p>
+<ol>
+<li>老貓，《關於設立A.I.專用版的提案及相關討論》，意見箱，2026-11-17：https://wildpolis.net/viewtopic.php?f=23&amp;t=1442</li>
+<li>狐鬼瀟湘，《[討論中] AI 專版與相關（預定2026-11-22中午開始投票）》，露天議場，2026-11-17 至 11-21：https://wildpolis.net/viewtopic.php?f=25&amp;t=1443</li>
+<li>狐鬼瀟湘，《[投票] AI專版設立與否》，露天議場，2026-11-22 至 11-29：https://wildpolis.net/viewtopic.php?f=25&amp;t=1693</li>
+<li>狐鬼瀟湘，《AI專版成立，版規討論。》，露天議場，2026-11-29：https://wildpolis.net/viewtopic.php?f=25&amp;t=2409</li>
+<li>新設 AI 專版（表版）：https://wildpolis.net/viewforum.php?f=38</li>
+<li>前史引用：《[已結案]關於AI繪圖的分類》：https://wildpolis.net/viewtopic.php?t=890（本報告僅依 t1442 之引用，未另行擷取）</li>
+<li>當事人（Kokko_X），2026-11-30：https://x.com/Kokko_X/status/2127419481106636868（註冊會員數、日活躍發文人數與「沒有投票門檻」為當事人陳述；15:0 與未載明門檻可對照 t1693、t2409）</li>
+</ol>
+<hr />
+<h2>English Abstract</h2>
+<p><strong>Report on the Creation of the AI Boards at Wildpolis (wildpolis.net), November 2026</strong></p>
+<p>On 17 November 2026, a member of the Taiwanese furry forum Wildpolis (野性城邦) proposed a separate board for generative-AI works, and the administrator opened a discussion thread the same day. The thread had 12 posts from 5 participants; no AI-work poster took part and no one argued against separation. A poll held from 22 to 29 November ended 15 to 0 in favor; voter names are not public. The public poll page stated no quorum or minimum turnout or pass threshold; the author records over 600 registered members and fewer than four daily active posters. Before the poll, the forum already offered a tag blacklist that let logged-in members hide AI posts; the stated reason for a separate board was that the blacklist does not apply to guests. The boards opened on 29 November as 機巧綴合 and 慾念煉合, although a neutral name had been proposed. The new board was not connected to Discord notifications. Each claim above is marked as a public post, the author's own account, or analysis.</p>
+</article>
+</body>
+</html>
