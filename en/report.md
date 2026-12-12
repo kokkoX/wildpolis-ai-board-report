@@ -256,3 +256,5 @@ All of the following are public pages that can be viewed without login. Content 
 ---
 
 *Annotated English edition (American English), v6, 12 December 2026. Argumentative consistency refined on volume rationale versus classification criterion; board-name comparison corrected; wording on absence of explicit opposition made precise. Original Chinese report remains the primary source for verbatim quotations. Limitations section retained.*
+
+*This report was researched and written by the author. AI tools were used to assist with English editing, structure checks, and translation from the author’s Chinese notes. All facts, sources, and judgments are the author’s.*
