@@ -229,6 +229,23 @@ All of the following are 〔Analysis〕; supporting details appear in the preced
 - The rules state that changes to the board name may be proposed. 〔Public〕 The author did not propose any. 〔Author〕
 - The author stopped posting works on the site in late November 2026. 〔Author〕
 
+## FAQ
+
+**Q: What happened at Wildpolis in November 2026?**  
+A: Wildpolis, a Taiwanese furry forum, created two boards for generative-AI works after a discussion with 12 posts from 5 speakers and a vote that ended 15–0 in favor. No AI-work poster participated in the public discussion.
+
+**Q: Was the 15-0 vote representative?**  
+A: The public voting page stated no threshold, quorum, or minimum votes. The author reported over 600 registered accounts (including dormant ones) and fewer than 4 daily active posters. Without a baseline of turnout in prior votes, 15 votes alone cannot establish representativeness. See Limitations.
+
+**Q: Why did the forum need a separate board if members could already hide AI content?**  
+A: Before the vote, logged-in members could hide AI content with a prefix blacklist. The administrator’s stated reason for a separate board was that this filter does not apply to guests. A narrower proposal to exclude AI posts from the latest-threads area for guests received no recorded administrator response in the cited threads.
+
+**Q: Why do the board names matter?**  
+A: The public board is named 機巧綴合 (literally ingenious contrivance and patchwork stitching). The restricted board is named 慾念煉合 (literally desire subjected to smelting or refinement). Existing boards in the original section draw on imagery of craft, inspiration, and media. The new names frame AI output through imagery of assembly and refinement. This is a contested classification language, not a neutral technical description.
+
+**Q: Did the author take part in the discussion or vote?**  
+A: No. The author did not participate in the public discussion and did not vote. The author received two private invitations from the administrator during the discussion period and declined. The author does not claim non-participation was costless.
+
 ---
 
 ## Limitations
@@ -263,7 +280,7 @@ The archive.ph snapshots linked in items 1–4 were captured on 12 December 2026
 - **Last verified:** 12 December 2026
 - **Archival policy:** This report is maintained as a dated archival record. Any future changes to board names, rules, or posting thresholds will be appended here as dated notes rather than silently editing the report body.
 - **Update log:**
-    - **12 December 2026:** Added `archive.ph` web snapshots for the four primary public Wildpolis forum threads (`t=1442`, `t=1443` pp. 1–2, `t=1693`, `t=2409`) and added this verification & update log.
+    - **12 December 2026:** Added `archive.ph` web snapshots for the four primary public Wildpolis forum threads (`t=1442`, `t=1443` pp. 1–2, `t=1693`, `t=2409`), added the FAQ section to align with the Medium edition, and added this verification & update log.
 
 ---
 
