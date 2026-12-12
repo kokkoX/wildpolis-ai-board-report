@@ -179,13 +179,25 @@
 
 以下帖子均為公開頁面，無須登入即可瀏覽。內容由當事人於 2026-11-30 擷取保存（文字與截圖）。
 
-1. 老貓，《關於設立A.I.專用版的提案及相關討論》，意見箱，2026-11-17：https://wildpolis.net/viewtopic.php?f=23&t=1442
-2. 狐鬼瀟湘，《[討論中] AI 專版與相關（預定2026-11-22中午開始投票）》，露天議場，2026-11-17 至 11-21：https://wildpolis.net/viewtopic.php?f=25&t=1443
-3. 狐鬼瀟湘，《[投票] AI專版設立與否》，露天議場，2026-11-22 至 11-29：https://wildpolis.net/viewtopic.php?f=25&t=1693
-4. 狐鬼瀟湘，《AI專版成立，版規討論。》，露天議場，2026-11-29：https://wildpolis.net/viewtopic.php?f=25&t=2409
+1. 老貓，《關於設立A.I.專用版的提案及相關討論》，意見箱，2026-11-17：https://wildpolis.net/viewtopic.php?f=23&t=1442（[網頁存檔](https://archive.ph/OS0DW)）
+2. 狐鬼瀟湘，《[討論中] AI 專版與相關（預定2026-11-22中午開始投票）》，露天議場，2026-11-17 至 11-21：https://wildpolis.net/viewtopic.php?f=25&t=1443（[網頁存檔 p.1](https://archive.ph/HG5TC)、[網頁存檔 p.2](https://archive.ph/uQFdQ)）
+3. 狐鬼瀟湘，《[投票] AI專版設立與否》，露天議場，2026-11-22 至 11-29：https://wildpolis.net/viewtopic.php?f=25&t=1693（[網頁存檔](https://archive.ph/2NwfE)）
+4. 狐鬼瀟湘，《AI專版成立，版規討論。》，露天議場，2026-11-29：https://wildpolis.net/viewtopic.php?f=25&t=2409（[網頁存檔](https://archive.ph/HBNuk)）
 5. 新設 AI 專版（表版）：https://wildpolis.net/viewforum.php?f=38
 6. 前史引用：《[已結案]關於AI繪圖的分類》：https://wildpolis.net/viewtopic.php?t=890（本報告僅依 t1442 之引用，未另行擷取）
 7. 當事人（Kokko_X），2026-11-30：https://x.com/Kokko_X/status/2127419481106636868（註冊會員數、日活躍發文人數與「沒有投票門檻」為當事人陳述；15:0 與未載明門檻可對照 t1693、t2409）
+
+上述第 1–4 項之 archive.ph 網頁快照皆於 2026 年 12 月 12 日（台北時間 UTC+8）擷取。
+
+---
+
+## 最後核對日期與更新紀錄
+
+- **資料截止日期**：2026 年 11 月 30 日
+- **最後核對日期**：2026 年 12 月 12 日
+- **存檔原則**：本報告採定版存檔形式維護；日後若「野性城邦」調整專版名稱、版規或發文門檻，將以附註加註日期的方式追加於此，不靜默修改正文。
+- **更新紀錄**：
+    - **2026 年 12 月 12 日**：補齊四篇主要公開討論串（`t=1442`、`t=1443` 第 1–2 頁、`t=1693`、`t=2409`）的 `archive.ph` 網頁存檔連結，並新增本核對日期與更新紀錄欄位。
 
 ---
 
