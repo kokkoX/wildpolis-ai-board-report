@@ -245,13 +245,25 @@ All of the following are 〔Analysis〕; supporting details appear in the preced
 
 All of the following are public pages that can be viewed without login. Content was captured and saved by the author on 30 November 2026 (Taipei time, UTC+8; text and screenshots).
 
-1. 老貓, *Proposal and Related Discussion on Establishing an A.I. Dedicated Board*, Suggestions box, 17 November 2026: https://wildpolis.net/viewtopic.php?f=23&t=1442
-2. 狐鬼瀟湘, *[Under Discussion] AI Board and Related Matters (voting scheduled to begin noon 22 November 2026)*, open forum, 17–21 November 2026: https://wildpolis.net/viewtopic.php?f=25&t=1443
-3. 狐鬼瀟湘, *[Vote] Whether to Establish an AI Board*, open forum, 22–29 November 2026: https://wildpolis.net/viewtopic.php?f=25&t=1693
-4. 狐鬼瀟湘, *AI Boards Established; Rules Discussion*, open forum, 29 November 2026: https://wildpolis.net/viewtopic.php?f=25&t=2409
+1. 老貓, *Proposal and Related Discussion on Establishing an A.I. Dedicated Board*, Suggestions box, 17 November 2026: https://wildpolis.net/viewtopic.php?f=23&t=1442 ([archive](https://archive.ph/OS0DW))
+2. 狐鬼瀟湘, *[Under Discussion] AI Board and Related Matters (voting scheduled to begin noon 22 November 2026)*, open forum, 17–21 November 2026: https://wildpolis.net/viewtopic.php?f=25&t=1443 ([archive p.1](https://archive.ph/HG5TC), [archive p.2](https://archive.ph/uQFdQ))
+3. 狐鬼瀟湘, *[Vote] Whether to Establish an AI Board*, open forum, 22–29 November 2026: https://wildpolis.net/viewtopic.php?f=25&t=1693 ([archive](https://archive.ph/2NwfE))
+4. 狐鬼瀟湘, *AI Boards Established; Rules Discussion*, open forum, 29 November 2026: https://wildpolis.net/viewtopic.php?f=25&t=2409 ([archive](https://archive.ph/HBNuk))
 5. Newly created AI board (public): https://wildpolis.net/viewforum.php?f=38
 6. Prior closed thread cited: *[Resolved] On the Classification of AI Artwork*: https://wildpolis.net/viewtopic.php?t=890 (this report relies only on the citation in t1442; the thread itself was not separately captured)
 7. Author (Kokko_X), 30 November 2026: https://x.com/Kokko_X/status/2127419481106636868 (registered-member count, daily-active poster count, and “no voting threshold” are the author’s statements; the 15:0 result and the absence of a stated threshold can be cross-checked against t1693 and t2409)
+
+The archive.ph snapshots linked in items 1–4 were captured on 12 December 2026 (Taipei time, UTC+8).
+
+---
+
+## Last Verified & Update Log
+
+- **Data cutoff:** 30 November 2026
+- **Last verified:** 12 December 2026
+- **Archival policy:** This report is maintained as a dated archival record. Any future changes to board names, rules, or posting thresholds will be appended here as dated notes rather than silently editing the report body.
+- **Update log:**
+    - **12 December 2026:** Added `archive.ph` web snapshots for the four primary public Wildpolis forum threads (`t=1442`, `t=1443` pp. 1–2, `t=1693`, `t=2409`) and added this verification & update log.
 
 ---
 
